@@ -1,4 +1,4 @@
-# Home | ECE477
+# Home | ECE477 | Team 6
 ## Important Links
 [Team Google Drive](https://drive.google.com/open?id=1XckjoIuOaa2rBDFGKT2igouxrdKsqDgk)
 
