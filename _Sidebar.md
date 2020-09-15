@@ -6,6 +6,7 @@
 **Proposal**
 
 **Software**
+* [Show Me A Thing W1](https://github.com/mitchellciupak/ECE_477/wiki/Show-Me-A-Thing-Week-1)
 
 **Troubleshooting**
 
